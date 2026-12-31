@@ -43,6 +43,15 @@ Tuned Random Forest on the test set: **RMSE 0.608, MAE 0.473, R² 0.450**
 - Volatile acidity has the strongest negative correlation (r = -0.395).
 - The model tends to pull predictions toward the middle scores on a few sample inputs.
 
+## Next steps
+
+- Put preprocessing and the model in one `Pipeline`, so scaling is fitted within each cross-validation fold.
+- Try Extra Trees or XGBoost.
+- Improve predictions for rare scores (3, 4, 7, 8), for example with sample weights.
+- Check the error for each quality score, not only the overall RMSE, MAE and R².
+- Use permutation importance to see which features the model relies on.
+- Try classification (low, average, high) and compare it with regression.
+
 ## How to run
 
 ```bash
