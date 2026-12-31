@@ -26,11 +26,11 @@ Cross-validation with the original features, before tuning:
 
 | Model | RMSE | MAE | R² |
 |---|---|---|---|
-| Random Forest | 0.649 | 0.497 | 0.378 |
-| SVR | 0.662 | 0.500 | 0.354 |
+| Random Forest | 0.649 | 0.497 | 0.379 |
+| SVR | 0.662 | 0.501 | 0.354 |
 | Gradient Boosting | 0.664 | 0.514 | 0.350 |
 | Linear Regression | 0.676 | 0.523 | 0.326 |
-| Decision Tree | 0.900 | 0.606 | -0.198 |
+| Decision Tree | 0.904 | 0.611 | -0.208 |
 
 Tuning lowered the Random Forest cross-validation RMSE to 0.644.
 
@@ -45,7 +45,6 @@ Tuned Random Forest on the test set: **RMSE 0.608, MAE 0.473, R² 0.450**
 
 ## Next steps
 
-- Put preprocessing and the model in one `Pipeline`, so scaling is fitted within each cross-validation fold.
 - Try Extra Trees or XGBoost.
 - Improve predictions for rare scores (3, 4, 7, 8), for example with sample weights.
 - Check the error for each quality score, not only the overall RMSE, MAE and R².
